@@ -1,0 +1,46 @@
+/* Hoja de estilos */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header,
+footer {
+    height: 20vh;
+    background-color: lightgray;
+}
+
+main {
+    height: 60vh;
+    background-color: turquoise;
+}
+
+.menu {
+    background-color: #333;
+    padding: 0;
+    margin: 0;
+}
+
+.menu>.menu-list {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    color: white;
+
+    .menu-item {
+        background-color: aqua;
+        padding: 1rem;
+        margin: 2rem 1.5rem 0.5rem 1rem;
+        color: black;
+    }
+}
+
+.content {
+    margin: 2rem 4rem;
+}
+
+/* margin: 10px; - 1 todos los lados
+   margin: 10px 15px; - 2 vertical horizontal
+   margin: 10px 15px 20px; - 3 superior horizontal inferior
+   margin: 10px 15px 10px 15px; - 4 superior derecho inferior izquierdo
+*/
